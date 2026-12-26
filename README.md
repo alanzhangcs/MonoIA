@@ -1,7 +1,7 @@
 <div align="center">
 <h1>Towards Intrinsic-Aware Monocular 3D Object Detection</h1>
 
-<a href="https://arxiv.org/abs/2603.27059"><img src="https://img.shields.io/badge/arXiv-2503.11651-b31b1b" alt="arXiv"></a>
+<a href="https://arxiv.org/abs/2603.27059"><img src="https://img.shields.io/badge/arXiv-2603.27059-b31b1b" alt="arXiv"></a>
 <a href="https://alanzhangcs.github.io/monoia-page/"><img src="https://img.shields.io/badge/Project_Page-green" alt="Project Page"></a>
 <a href="https://huggingface.co/zhihao406/MonoIA"><img src='https://img.shields.io/badge/HuggingFace-Model-orange?logo=huggingface'></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
